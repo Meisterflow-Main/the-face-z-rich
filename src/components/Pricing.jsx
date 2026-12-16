@@ -120,7 +120,7 @@ const PRICE_LIST_DE = [
     id: "phytomer-spa-rueckenbehandlung",
     title: "PHYTOMER SPA RÜCKENBEHANDLUNG",
     services: [
-      { name: "Phytomer Spa Rückenbehandlung", price: "120", bookingUrl: "https://www.fresha.com/book-now/the-face-denise-claire-gadient-l38o3gpn/services?lid=2973074&eid=5255094&oiid=sv%3A29649913&share=true&pId=2873845" },
+      { name: "Phytomer Spa Rückenbehandlung", price: "120", bookingUrl: "https://www.fresha.com/book-now/the-face-denise-claire-gadient-l38o3gpn/services?lid=2973074&eid=5255094&oiid=sv%3A30700971&share=true&pId=2873845" },
     ],
   },
   {
@@ -249,7 +249,7 @@ const PRICE_LIST_EN = [
     id: "phytomer-spa-rueckenbehandlung",
     title: "PHYTOMER SPA BACK TREATMENT",
     services: [
-      { name: "Phytomer Spa Back Treatment", price: "120", bookingUrl: "https://www.fresha.com/book-now/the-face-denise-claire-gadient-l38o3gpn/services?lid=2973074&eid=5255094&oiid=sv%3A29649913&share=true&pId=2873845" },
+      { name: "Phytomer Spa Back Treatment", price: "120", bookingUrl: "https://www.fresha.com/book-now/the-face-denise-claire-gadient-l38o3gpn/services?lid=2973074&eid=5255094&oiid=sv%3A30700971&share=true&pId=2873845" },
     ],
   },
   {
