@@ -764,7 +764,7 @@ export const SERVICES = [
         subtitle: "Rückenbehandlung mit Algen & Mineralien aus der Bretagne",
         price: "120",
         bookingUrl:
-          "https://www.fresha.com/book-now/the-face-denise-claire-gadient-l38o3gpn/services?lid=2973074&eid=5255094&oiid=sv%3A29649913&share=true&pId=2873845",
+          "https://www.fresha.com/book-now/the-face-denise-claire-gadient-l38o3gpn/services?lid=2973074&eid=5255094&oiid=sv%3A30700971&share=true&pId=2873845",
         desc: "Luxuriöse Rückenbehandlung mit Phytomer Algen und Mineralien aus der Bretagne. Tiefenreinigung, sanftes Peeling, warme Algenkompressen, Massage und beruhigende Maske für einen entspannten, gepflegten Rücken.",
       },
     ],
