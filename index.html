@@ -148,7 +148,43 @@
       "publisher": { "@id": "https://theface-zuerich.ch/" }
     }
     </script>
-  </head>
+  <!-- mf-analytics: Reichweitenmessung nur nach Zustimmung im Cookie-Banner, nie im Portal -->
+<script>
+(function(){
+  var ID="G-16BPSLYT08";
+  if(/^\/(crm|admin)/.test(location.pathname))return;
+  var done=false;
+  function granted(){
+    try{
+      for(var i=0;i<localStorage.length;i++){
+        var k=localStorage.key(i);
+        if(!/cookie|consent/i.test(k))continue;
+        var v=localStorage.getItem(k);
+        if(!v)continue;
+        if(/^(true|accepted|all|yes)$/i.test(v))return true;
+        try{var o=JSON.parse(v);if(o&&(o.analytics===true||o.statistics===true||o.statistik===true||o.analytik===true||o.all===true||o.accepted===true))return true;}catch(e){}
+      }
+    }catch(e){}
+    return false;
+  }
+  function load(){
+    if(done)return;
+    done=true;
+    var s=document.createElement("script");
+    s.async=true;
+    s.src="https://www.googletagmanager.com/gtag/js?id="+ID;
+    document.head.appendChild(s);
+    window.dataLayer=window.dataLayer||[];
+    function gtag(){window.dataLayer.push(arguments);}
+    gtag("js",new Date());
+    gtag("config",ID,{anonymize_ip:true});
+  }
+  function check(){if(granted())load();}
+  check();
+  var t=setInterval(function(){check();if(done)clearInterval(t);},1500);
+})();
+</script>
+</head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
