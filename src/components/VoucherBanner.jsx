@@ -12,24 +12,26 @@ export default function VoucherBanner() {
   return (
     <section
       aria-label={t("voucher_banner_title")}
-      className="relative bg-[#F3EADA] pt-16 sm:pt-20"
+      className="relative overflow-hidden bg-gradient-to-r from-[#22394C] via-[#33506A] to-[#476480] pt-16 sm:pt-20"
     >
-      {/* Delicate gold hairlines as accents */}
-      <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#B08D4F]/60 to-transparent" />
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-[#B08D4F]/40 to-transparent" />
+      {/* Soft gold light accents */}
+      <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#D9B978]/70 to-transparent" />
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-[#D9B978]/45 to-transparent" />
+      <div className="pointer-events-none absolute -left-24 top-1/2 h-64 w-64 -translate-y-1/2 rounded-full bg-[#D9B978]/10 blur-3xl" />
+      <div className="pointer-events-none absolute -right-16 -top-10 h-56 w-56 rounded-full bg-[#D9B978]/10 blur-3xl" />
 
-      <div className="mx-auto max-w-7xl px-5 sm:px-8">
-        <div className="grid grid-cols-1 items-center gap-4 py-6 sm:grid-cols-[auto_1fr] sm:gap-6 sm:py-5 lg:grid-cols-[auto_1fr_auto] lg:py-6">
-          {/* Gift box with golden ribbon + branded voucher */}
-          <div className="flex items-center justify-center gap-4 sm:justify-start">
+      <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
+        <div className="grid grid-cols-1 items-center gap-4 py-6 sm:grid-cols-[auto_1fr] sm:gap-6 lg:grid-cols-[auto_1fr_auto] lg:py-7">
+          {/* Gift box with golden ribbon + branded voucher on an ivory tile */}
+          <div className="mx-auto flex items-center justify-center gap-3 rounded-2xl border border-[#D9B978]/35 bg-[#FBF7EF] px-4 py-3 shadow-[0_10px_28px_rgba(8,18,28,0.28)] sm:mx-0 sm:justify-start">
             <img
               src={GIFT_IMAGE}
               alt={t("voucher_banner_alt")}
-              className="h-20 w-auto object-contain mix-blend-multiply sm:h-16 lg:h-[84px]"
+              className="h-16 w-auto object-contain mix-blend-multiply lg:h-20"
               loading="lazy"
               decoding="async"
             />
-            <div className="hidden h-[94px] w-[112px] rotate-[-7deg] flex-col items-center justify-center gap-1 rounded-[5px] border border-[#B08D4F]/45 bg-[#FCF8F1] px-2 text-center shadow-[0_6px_16px_rgba(90,70,40,0.15)] sm:flex">
+            <div className="hidden h-[86px] w-[104px] rotate-[-7deg] flex-col items-center justify-center gap-1 rounded-[5px] border border-[#B08D4F]/50 bg-white px-2 text-center shadow-[0_6px_16px_rgba(90,70,40,0.18)] sm:flex">
               <Gift size={13} className="text-[#B08D4F]" />
               <span className="text-[7px] font-semibold tracking-[0.12em] text-[#8A6A33]">THE FACE®</span>
               <span className="text-[6px] leading-tight tracking-[0.04em] text-[#8A6A33]/85">
@@ -41,13 +43,14 @@ export default function VoucherBanner() {
 
           {/* Message */}
           <div className="text-center sm:text-left lg:text-center">
-            <p className="mb-1.5 text-[10px] font-medium uppercase tracking-[0.28em] text-[#9C7C3C]">
+            <span className="mb-2 inline-flex items-center gap-1.5 rounded-full border border-[#D9B978]/45 bg-[#D9B978]/10 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.22em] text-[#EBD9B4]">
+              <Gift size={11} className="shrink-0" />
               {t("voucher_banner_eyebrow")}
-            </p>
-            <h2 className="font-heading text-[22px] font-medium leading-tight tracking-[-0.01em] text-charcoal sm:text-2xl">
+            </span>
+            <h2 className="font-heading text-[23px] font-medium leading-tight tracking-[-0.01em] text-[#FAF6EE] sm:text-[26px]">
               {t("voucher_banner_title")}
             </h2>
-            <p className="mt-1.5 font-body text-[13px] leading-relaxed text-charcoal/65 sm:text-sm">
+            <p className="mt-1.5 font-body text-[13px] leading-relaxed text-[#EDF2F6]/75 sm:text-sm">
               {t("voucher_banner_desc")}
             </p>
           </div>
@@ -56,12 +59,12 @@ export default function VoucherBanner() {
           <div className="flex justify-center sm:col-span-2 lg:col-span-1 lg:justify-end">
             <Link
               to={localizePath("/treatcards")}
-              className="group inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#9C7C3C] px-7 py-3.5 text-sm font-semibold tracking-wide text-white shadow-[0_4px_14px_rgba(156,124,60,0.28)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#8A6B31] hover:shadow-[0_8px_22px_rgba(156,124,60,0.34)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9C7C3C]/50 focus-visible:ring-offset-2 sm:w-auto"
+              className="group inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#FBF7EF] px-7 py-3.5 text-sm font-semibold tracking-wide text-[#22394C] shadow-[0_6px_20px_rgba(8,18,28,0.32)] ring-1 ring-[#D9B978]/50 transition-all duration-300 hover:-translate-y-0.5 hover:bg-white hover:shadow-[0_10px_26px_rgba(8,18,28,0.38)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D9B978] focus-visible:ring-offset-2 focus-visible:ring-offset-[#33506A] sm:w-auto"
             >
               {t("voucher_banner_cta")}
               <ArrowRight
                 size={16}
-                className="transition-transform duration-300 group-hover:translate-x-1"
+                className="text-[#A9823F] transition-transform duration-300 group-hover:translate-x-1"
               />
             </Link>
           </div>

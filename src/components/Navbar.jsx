@@ -99,7 +99,7 @@ export default function Navbar() {
           <Link
             to={localizePath("/treatcards")}
             aria-label={t("nav_vouchers")}
-            className="group inline-flex items-center gap-1.5 text-sm font-semibold text-white bg-[#9C7C3C] hover:bg-[#8A6B31] px-4 py-2.5 rounded-full shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 tracking-wide whitespace-nowrap"
+            className="group inline-flex items-center gap-1.5 text-sm font-semibold text-white bg-gradient-to-r from-[#B08D4F] to-[#9C7C3C] hover:from-[#C09A56] hover:to-[#A9823F] px-4 py-2.5 rounded-full shadow-[0_2px_10px_rgba(156,124,60,0.35)] hover:shadow-[0_6px_16px_rgba(156,124,60,0.4)] hover:-translate-y-0.5 transition-all duration-300 tracking-wide whitespace-nowrap"
           >
             <Gift size={16} className="transition-transform duration-300 group-hover:-rotate-12" />
             <span className="hidden xl:inline">{t("nav_vouchers")}</span>
@@ -172,7 +172,7 @@ export default function Navbar() {
             <Link
               to={localizePath("/treatcards")}
               onClick={() => setOpen(false)}
-              className="flex items-center justify-center gap-2 text-sm font-semibold text-white bg-[#9C7C3C] px-5 py-3 rounded-full"
+              className="flex items-center justify-center gap-2 text-sm font-semibold text-white bg-gradient-to-r from-[#B08D4F] to-[#9C7C3C] px-5 py-3 rounded-full shadow-[0_2px_10px_rgba(156,124,60,0.35)]"
             >
               <Gift size={16} /> {t("nav_vouchers")}
             </Link>

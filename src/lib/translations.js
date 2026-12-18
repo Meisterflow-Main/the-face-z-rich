@@ -100,7 +100,7 @@ export const UI_STRINGS = {
     contact_send: "Anfrage senden",
     contact_sending: "Wird gesendet…",
     contact_success:
-      "Vielen Dank! Deine Anfrage ist eingegangen. Ich melde mich bald bei Dir.",
+      "Vielen herzlichen Dank! Deine Anfrage ist eingegangen. Ich melde mich bald bei Dir.",
     contact_error:
       "Da ist leider etwas schiefgelaufen. Bitte versuche es später erneut oder schreibe mir direkt per WhatsApp.",
     contact_err_name: "Bitte gib Deinen Namen ein.",
@@ -288,7 +288,7 @@ export const UI_STRINGS = {
     contact_send: "Send request",
     contact_sending: "Sending…",
     contact_success:
-      "Thank you! Your request has been received. I will get back to you soon.",
+      "Thank you very much! Your request has been received. I will get back to you soon.",
     contact_error:
       "Something went wrong. Please try again later or contact me directly via WhatsApp.",
     contact_err_name: "Please enter your name.",
