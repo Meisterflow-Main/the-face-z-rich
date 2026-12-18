@@ -761,13 +761,17 @@ export const SERVICES = [
     variants: [
       {
         name: "Phytomer Spa Rückenbehandlung",
-        subtitle: "Rückenbehandlung mit Algen & Mineralien aus der Bretagne",
-        price: "120",
+        subtitle: "25 Minuten · nur als Add-on zu einer Gesichtsbehandlung ab Pro Skin 45",
+        price: "60",
         bookingUrl:
           "https://www.fresha.com/book-now/the-face-denise-claire-gadient-l38o3gpn/services?lid=2973074&eid=5255094&oiid=sv%3A30700971&share=true&pId=2873845",
-        desc: "Luxuriöse Rückenbehandlung mit Phytomer Algen und Mineralien aus der Bretagne. Tiefenreinigung, sanftes Peeling, warme Algenkompressen, Massage und beruhigende Maske für einen entspannten, gepflegten Rücken.",
+        desc: "Luxuriöse Rückenbehandlung mit Phytomer Algen und Mineralien aus der Bretagne. Tiefenreinigung, sanftes Peeling, warme Algenkompressen, Massage und beruhigende Maske für einen entspannten, gepflegten Rücken. Die Behandlung dauert 25 Minuten und ist ausschliesslich als Add-on zu einer Gesichtsbehandlung ab Pro Skin 45 buchbar – nicht zu LuminFusion oder Microneedling.",
       },
     ],
+    notice: {
+      title: "Nur als Add-on buchbar",
+      body: "Die Phytomer Spa Rückenbehandlung dauert 25 Minuten und kostet CHF 60.\nSie ist nur in Kombination mit einer Gesichtsbehandlung ab Pro Skin 45 buchbar.\nNicht buchbar als Add-on zu LuminFusion oder Microneedling.",
+    },
     benefits: [
       "Algen und Mineralien direkt aus der Bretagne",
       "Tiefenreinigung und sanftes Peeling",
@@ -781,7 +785,7 @@ export const SERVICES = [
       "Rückenmassage",
       "Beruhigende Maske und Abschlusspflege",
     ],
-    priceFactors: [{ label: "Phytomer Spa Rückenbehandlung", price: "120" }],
+    priceFactors: [{ label: "Phytomer Spa Rückenbehandlung", price: "60" }],
     faqs: [
       {
         q: "Was ist die Phytomer Spa Rückenbehandlung?",
@@ -792,8 +796,12 @@ export const SERVICES = [
         a: "Für alle, die Verspannungen lösen und ihrem Rücken etwas Gutes tun möchten – auch bei unreiner Haut am Rücken.",
       },
       {
+        q: "Kann ich die Rückenbehandlung einzeln buchen?",
+        a: "Nein. Die Phytomer Spa Rückenbehandlung ist nur als Add-on in Kombination mit einer Gesichtsbehandlung ab Pro Skin 45 buchbar. Nicht buchbar ist sie als Add-on zu LuminFusion oder Microneedling.",
+      },
+      {
         q: "Wie lange dauert die Behandlung?",
-        a: "Die Behandlung dauert etwa 45 bis 60 Minuten.",
+        a: "Die Behandlung dauert 25 Minuten.",
       },
       {
         q: "Wie oft sollte ich die Behandlung wiederholen?",

@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from "react";
+import React, { useState, useMemo, useEffect } from "react";
 import { Calendar } from "lucide-react";
 import ScrollReveal from "@/components/ScrollReveal";
 import { BRAND } from "@/lib/brand";
@@ -13,6 +13,16 @@ export default function PriceCalculator({ region }) {
     () => PRICE_TREATMENTS.find((t) => t.id === treatmentId) || PRICE_TREATMENTS[0],
     [treatmentId]
   );
+
+  // Add-ons that are only allowed with certain treatments
+  const allowedAddons = useMemo(
+    () => PRICE_ADDONS.filter((a) => !a.treatments || a.treatments.includes(treatmentId)),
+    [treatmentId]
+  );
+
+  useEffect(() => {
+    setAddons((prev) => prev.filter((id) => allowedAddons.some((a) => a.id === id)));
+  }, [allowedAddons]);
 
   const total = useMemo(
     () => treatment.price + addons.reduce((sum, id) => {
@@ -65,7 +75,7 @@ export default function PriceCalculator({ region }) {
             <div>
               <label className="block text-sm font-semibold text-charcoal mb-2">3. Zusatzoptionen</label>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
-                {PRICE_ADDONS.map((a) => {
+                {allowedAddons.map((a) => {
                   const active = addons.includes(a.id);
                   return (
                     <button

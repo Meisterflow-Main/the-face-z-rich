@@ -47,6 +47,21 @@ export const PRICE_TREATMENTS = [
 ];
 
 export const PRICE_ADDONS = [
+  {
+    id: "phytomer_back",
+    label: "Phytomer Spa Rücken (25 Min.)",
+    price: 60,
+    treatments: [
+      "pro_skin_45",
+      "pro_skin_60",
+      "pro_skin_90",
+      "ultra_skin_120",
+      "pro_clear",
+      "pro_bright",
+      "pro_calm",
+      "longevity_glow",
+    ],
+  },
   { id: "black_eyepads", label: "Black Eyepads", price: 20 },
   { id: "lashtint", label: "Lashtint", price: 40 },
   { id: "plump_peel", label: "Plump Peel & Phyto E2", price: 20 },

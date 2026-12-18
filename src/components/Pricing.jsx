@@ -120,7 +120,7 @@ const PRICE_LIST_DE = [
     id: "phytomer-spa-rueckenbehandlung",
     title: "PHYTOMER SPA RÜCKENBEHANDLUNG",
     services: [
-      { name: "Phytomer Spa Rückenbehandlung", price: "120", bookingUrl: "https://www.fresha.com/book-now/the-face-denise-claire-gadient-l38o3gpn/services?lid=2973074&eid=5255094&oiid=sv%3A30700971&share=true&pId=2873845" },
+      { name: "Phytomer Spa Rückenbehandlung", price: "60", note: "Add-on · 25 Min. · nur mit Gesichtsbehandlung ab Pro Skin 45", bookingUrl: "https://www.fresha.com/book-now/the-face-denise-claire-gadient-l38o3gpn/services?lid=2973074&eid=5255094&oiid=sv%3A30700971&share=true&pId=2873845" },
     ],
   },
   {
@@ -249,7 +249,7 @@ const PRICE_LIST_EN = [
     id: "phytomer-spa-rueckenbehandlung",
     title: "PHYTOMER SPA BACK TREATMENT",
     services: [
-      { name: "Phytomer Spa Back Treatment", price: "120", bookingUrl: "https://www.fresha.com/book-now/the-face-denise-claire-gadient-l38o3gpn/services?lid=2973074&eid=5255094&oiid=sv%3A30700971&share=true&pId=2873845" },
+      { name: "Phytomer Spa Back Treatment", price: "60", note: "Add-on · 25 min · only with a facial treatment from Pro Skin 45", bookingUrl: "https://www.fresha.com/book-now/the-face-denise-claire-gadient-l38o3gpn/services?lid=2973074&eid=5255094&oiid=sv%3A30700971&share=true&pId=2873845" },
     ],
   },
   {
@@ -268,7 +268,7 @@ const PRICE_LIST_EN = [
   },
 ];
 
-function ServiceRow({ name, price, neu, neuLabel, bookingUrl }) {
+function ServiceRow({ name, price, neu, neuLabel, bookingUrl, note }) {
   return (
     <a
       href={bookingUrl || BRAND.booking}
@@ -276,13 +276,18 @@ function ServiceRow({ name, price, neu, neuLabel, bookingUrl }) {
       rel="noopener noreferrer"
       className="flex items-center justify-between gap-4 py-3 border-b border-gold/10 last:border-0 group/service rounded-sm px-2 -mx-2 hover:bg-gold/5 transition-colors"
     >
-      <div className="flex items-center gap-2 min-w-0">
-        {neu && (
-          <span className="text-[10px] tracking-[0.15em] uppercase text-white bg-gold px-2 py-0.5 rounded-sm shrink-0">
-            {neuLabel}
-          </span>
+      <div className="min-w-0">
+        <div className="flex items-center gap-2 min-w-0">
+          {neu && (
+            <span className="text-[10px] tracking-[0.15em] uppercase text-white bg-gold px-2 py-0.5 rounded-sm shrink-0">
+              {neuLabel}
+            </span>
+          )}
+          <span className="text-charcoal/80 group-hover/service:text-charcoal text-[15px] font-medium truncate transition-colors">{name}</span>
+        </div>
+        {note && (
+          <span className="block text-[11px] sm:text-xs text-charcoal/50 font-normal mt-0.5">{note}</span>
         )}
-        <span className="text-charcoal/80 group-hover/service:text-charcoal text-[15px] font-medium truncate transition-colors">{name}</span>
       </div>
       <span className="font-heading text-xl font-semibold text-charcoal tabular-nums shrink-0">
         <span className="text-charcoal/40 text-xs font-body font-normal mr-1">CHF</span>{price}.–
